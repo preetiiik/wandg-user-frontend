@@ -1,0 +1,82 @@
+/* ===== ARROWS ===== */
+.custom-arrow {
+    position: absolute;
+    top: 50%;
+    /* Adjusted to be vertically centered relative to cards */
+    transform: translateY(-50%);
+    z-index: 10;
+    width: 25px;
+    /* Smaller icon size */
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.custom-arrow:hover {
+    color: #AA2824;
+}
+
+/* Positioning for Featured Properties */
+.fp-prev {
+    left: -12px;
+}
+
+.fp-next {
+    right: -12px;
+}
+
+/* Positioning for Recently Added */
+.ra-prev {
+    left: -12px;
+}
+
+.ra-next {
+    right: -12px;
+}
+
+/* Desktop adjustments to keep arrows visible outside 7xl container */
+@media (max-width: 1280px) {
+
+    .fp-prev,
+    .ra-prev {
+        left: 0px;
+        background: white;
+        border-radius: 50%;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .fp-next,
+    .ra-next {
+        right: 0px;
+        background: white;
+        border-radius: 50%;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+}
+
+/* ===== PAGINATION DOTS ===== */
+/* Common pagination styling */
+.ra-pagination .swiper-pagination-bullet,
+.fp-pagination .swiper-pagination-bullet {
+    width: 8px;
+    height: 8px;
+    background: #d1d5db;
+    opacity: 1;
+    margin: 0 5px !important;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.ra-pagination .swiper-pagination-bullet-active,
+.fp-pagination .swiper-pagination-bullet-active {
+    background: #1e293b;
+    /* Dark blue-gray like Figma */
+    width: 12px;
+    /* Active bullet is a bit bigger */
+    height: 8px;
+    border-radius: 8px;
+}
