@@ -1,4 +1,3 @@
-// const Baseurl = "http://localhost:5000";
-const Baseurl = "https://wandg-properties-backend.onrender.com";
+const Baseurl = import.meta.env.VITE_API_URL || "http://localhost:5000";
 
 export default Baseurl;
